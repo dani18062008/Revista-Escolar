@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+            <style>.lw { font-size: 60px; }</style>
+        </head>
+        <body data-theme="light">
+            
+
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Revista Escolar - De la Química al Bienestar</title>
+  <style>
+    :root{--bg:#f6f8fb;--card:#ffffff;--muted:#6b7280;--accent:#0ea5a4;--accent-2:#06b6d4;--glass: rgba(255,255,255,0.6)}
+    [data-theme='dark']{--bg:#0b1220;--card:#071021;--muted:#9aa4b2;--accent:#22d3ee;--accent-2:#7dd3fc;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:linear-gradient(180deg,var(--bg),#fff); color:#0f172a}
+    header{background:linear-gradient(90deg,var(--accent),var(--accent-2)); color:white; padding:28px 20px; display:flex; align-items:center; gap:18px}
+    .logo{width:72px;height:72px;border-radius:12px;display:grid;place-items:center;font-weight:700;box-shadow:0 6px 18px rgba(2,6,23,0.2)}
+    .logo svg{width:56px;height:56px}
+    .title{flex:1}
+    .title h1{margin:0;font-size:1.4rem;letter-spacing:-0.5px}
+    .title p{margin:4px 0 0;font-size:0.92rem;opacity:0.95}
+    nav{display:flex;gap:8px}
+    .btn{background:rgba(255,255,255,0.15);border:none;color:white;padding:10px 12px;border-radius:10px;cursor:pointer;font-weight:600}
+    main{max-width:1100px;margin:26px auto;padding:12px}
+    .cover{display:grid;grid-template-columns:1fr 420px;gap:18px;align-items:stretch}
+    .card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 6px 18px rgba(12,18,36,0.06)}
+    .cover-hero{padding:28px}
+    .kicker{display:inline-block;background:linear-gradient(90deg,var(--accent-2),var(--accent));color:white;padding:6px 10px;border-radius:999px;font-weight:700;margin-bottom:12px}
+    h2{margin:8px 0 10px}
+    p.lead{color:var(--muted);line-height:1.6}
+    .toc{padding:16px;display:flex;flex-direction:column;gap:10px}
+    .toc a{display:block;padding:10px;border-radius:8px;text-decoration:none;color:var(--muted);background:linear-gradient(180deg,transparent,rgba(0,0,0,0.02));}
+    .toc a:hover{color:var(--accent)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .summary{display:flex;gap:12px;align-items:center}
+    .circle{width:56px;height:56px;border-radius:10px;background:var(--glass);display:grid;place-items:center;font-weight:700}
+    .section{margin-top:18px}
+    .article{display:grid;grid-template-columns:1fr 320px;gap:16px}
+    .article .side{position:sticky;top:20px}
+    .card small{color:var(--muted)}
+    .faq{display:grid;gap:8px}
+    .faq-item{background:linear-gradient(180deg,var(--card),#fbfbfb);padding:12px;border-radius:10px;cursor:pointer}
+    footer{max-width:1100px;margin:26px auto;padding:16px;color:var(--muted);font-size:0.9rem}
+    .controls{display:flex;gap:8px}
+    .pill{background:#eef2ff;padding:6px 10px;border-radius:999px;font-weight:700}
+    @media (max-width:980px){.cover{grid-template-columns:1fr} .article{grid-template-columns:1fr} .grid-3{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:640px){.grid-3{grid-template-columns:1fr}}
+    .btn-outline{background:transparent;border:2px solid rgba(255,255,255,0.12)}
+    .download{background:linear-gradient(90deg,#10b981,#06b6d4);color:white;padding:10px 14px;border-radius:10px;border:none;cursor:pointer}
+    .accent-text{color:var(--accent);font-weight:700}
+    /* simple accordion */
+    .accordion-content{max-height:0;overflow:hidden;transition:max-height 0.28s ease}
+    .faq-item.open .accordion-content{max-height:600px}
+    /* article cards */
+    .article-card{display:flex;flex-direction:column;gap:10px}
+    .article-card h3{margin:0}
+    .tag{font-size:0.78rem;padding:6px 8px;border-radius:8px;background:rgba(14,165,164,0.08);display:inline-block;color:var(--accent)}
+  </style>
+
+
+  <header>
+    <div class="logo">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="12" fill="#fff"></rect><g transform="translate(8 8)"><rect width="48" height="48" rx="8" fill="#0ea5a4"></rect><path d="M10 26c2-6 10-8 14-8s12 2 14 8c-6 8-20 8-28 0z" fill="#fff" opacity="0.95"></path></g></svg>
+    </div>
+    <div class="title">
+      <h1>De la Química al Bienestar</h1>
+      <p>Revista escolar — Edición especial: compuestos orgánicos y salud comunitaria</p>
+    </div>
+    <nav>
+      <button class="btn" id="themeToggle"> 🌙 Tema</button>
+      <button class="btn" onclick="document.getElementById('cover').scrollIntoView({behavior:'smooth'})">Portada</button>
+      <button class="btn" onclick="document.getElementById('articulo').scrollIntoView({behavior:'smooth'})">Artículo</button>
+      <button class="btn" onclick="window.print()">📄 Descargar/Imprimir</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="cover" class="cover">
+      <div class="card cover-hero">
+        <span class="kicker">Edición especial</span>
+        <h2>Un fármaco orgánico para cuidar la piel de nuestra comunidad</h2>
+        <p class="lead">Propuesta estudiantil que explora cómo alcoholes, fenoles, éteres, aldehídos, cetonas y ácidos carboxílicos pueden combinarse en una formulación tópica segura y efectiva para reducir infecciones y promover la cicatrización.</p>
+
+        <div class="summary">
+            <div>
+            <strong>Autor:</strong> Daniel Andres Parra Chacon — <span class="accent-text">Unicab Virtual</span><br>
+            <small class="muted">Octubre 2025 · Revista digital</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="card article-card">
+            <span class="tag">Problema</span>
+            <h3>Heridas e infecciones cutáneas</h3>
+            <p class="muted">Cómo un producto tópico accesible puede reducir complicaciones en la comunidad.</p>
+          </div>
+          <div class="card article-card">
+            <span class="tag">Ciencia</span>
+            <h3>Compuestos orgánicos protagonistas</h3>
+            <p class="muted">Alcoholes, fenoles, ésteres, aldehídos y ácidos carboxílicos: su papel en la formulación.</p>
+          </div>
+          <div class="card article-card">
+            <span class="tag">Impacto</span>
+            <h3>Menos antibióticos, más prevención</h3>
+            <p class="muted">Beneficios comunitarios y cuidado responsable.</p>
+          </div>
+        </div>
+
+      
+
+      <aside class="card">
+        <h3>Contenido</h3>
+        <div class="toc">
+          <a href="#articulo">Artículo principal — Diseño de la propuesta</a>
+          <a href="#protagonistas">Los protagonistas químicos</a>
+          <a href="#beneficios">Beneficios y riesgos</a>
+          <a href="#didactica">Sección didáctica</a>
+          <a href="#referencias">Referencias</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="articulo" class="section card">
+      <h2>Artículo principal: Diseño conceptual del fármaco tópico</h2>
+      <div class="article">
+        <div>
+          <p><strong>Problema objetivo:</strong> heridas superficiales e infecciones cutáneas comunes en la comunidad. Estas lesiones, si no se tratan adecuadamente, pueden evolucionar en infecciones y procesos más graves (celulitis, infección profunda,etc...).</p>
+
+          <h3 id="protagonistas">Los protagonistas químicos</h3>
+          <ul>
+            <li><strong>Alcoholes:</strong> antisépticos de acción rápida para limpieza.</li>
+            <li><strong>Fenoles:</strong> agentes antimicrobianos que actúan sobre membranas microbianas.</li>
+            <li><strong>Ésteres / éteres:</strong> usados para mejorar tolerancia y control de liberación.</li>
+            <li><strong>Aldehídos / Cetonas:</strong> en dosis bajas pueden aportar propiedades antiinflamatorias.</li>
+            <li><strong>Ácidos carboxílicos:</strong> regulación de pH y apoyo en la cicatrización.</li>
+          </ul>
+
+          <h3>Enfoque de formulación (conceptual)</h3>
+          <p>Proponemos un <strong>gel tópico</strong> con un derivado fenólico de baja irritación como principio activo, formulado como un pro-fármaco (éster) para liberación sostenida, con un coadyuvante de ácido carboxílico suave para mantener pH y favorecer la reparación de la piel.</p>
+
+          <h3>Beneficios esperados</h3>
+          <ol>
+            <li>Reducción de infecciones en heridas menores.</li>
+            <li>Menor uso de antibióticos orales.</li>
+            <li>Accesibilidad y facilidad de aplicación.</li>
+          </ol>
+
+          <h3 id="beneficios">Riesgos y efectos secundarios</h3>
+          <p>Es esencial evaluar irritación, sensibilización y posible absorción sistémica. Un buen programa de pruebas (in vitro y ensayos de tolerancia) es indispensable.</p>
+
+          <h3>Pasos propuestos para implementación comunitaria</h3>
+          <ol>
+            <li>Recopilar datos locales sobre tipos de heridas y patógenos.</li>
+            <li>Buscar colaboración con universidad/local laboratorio.</li>
+            <li>Realizar pruebas de laboratorio y ensayos de tolerancia.</li>
+            <li>Pilotaje con consentimiento informado.</li>
+            <li>Capacitación de promotores de salud.</li>
+          </ol>
+
+        </div>
+        <aside class="side card">
+          <h4>Ficha rápida</h4>
+          <p><small><strong>Nombre tentativo:</strong> <em>DermOrgánico+</em></small></p>
+          <p><small><strong>Forma:</strong> Gel tópico</small></p>
+          <p><small><strong>Uso:</strong> heridas superficiales, raspaduras.</small></p>
+          <p><small><strong>Precaución:</strong> no usar en heridas profundas ni mucosas.</small></p>
+
+          <h4>Opinión estudiantil</h4>
+          <blockquote style="font-size:0.92rem;margin:8px 0;padding:8px;background:linear-gradient(180deg,#f8fafc,#fff);border-radius:8px">"La química puede mejorar la vida de nuestras familias. Aprendimos que investigar trae soluciones reales."</blockquote>
+
+          <h4>Acciones inmediatas</h4>
+          <ul>
+            <li>Registrar interés de la comunidad</li>
+            <li>Contactar laboratorio universitario</li>
+            <li>Preparar resumen científico</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <div style="margin-top:12px" class="card">
+<h3>Preguntas frecuentes (FAQ)</h3>
+<div class="faq" id="faq">
+<div class="faq-item" data-open="">
+<strong>¿Es peligroso usar fenoles?</strong>
+<div class="accordion-content"><p>Los fenoles puros pueden ser irritantes y tóxicos; en formulaciones medicinales se usan derivados de baja irritación y concentraciones controladas. Siempre deben probarse antes de un uso general.</p></div>
+</div>
+<div class="faq-item">
+<strong>¿Puede esto sustituir a los antibióticos?</strong>
+<div class="accordion-content"><p>No: es una medida tópica preventiva/curativa en heridas menores. Infecciones severas requieren evaluación médica y, en su caso, antibióticos sistémicos.</p></div>
+</div>
+<div class="faq-item">
+<strong>¿Es apto para niños?</strong>
+<div class="accordion-content"><p>Se recomienda formular presentaciones específicas y realizar pruebas de tolerancia antes de uso pediátrico.</p></div>
+</div>
+</div>
+</div>
+
+
+
+
+  </main>
+
+  <footer>
+    <div style="max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px">
+      <div>
+        <strong>Creado por:</strong> Daniel Parra — <em>Unicab Virtual</em><br>
+        <small>Edición digital · Octubre 2025</small>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button class="btn" id="editBtn">Editar contenido</button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Theme toggle
+    const themeBtn = document.getElementById('themeToggle');
+    const root = document.body;
+    let dark = false;
+    themeBtn.addEventListener('click',()=>{
+      dark = !dark;
+      root.setAttribute('data-theme', dark? 'dark':'light');
+      themeBtn.textContent = dark? '☀️ Claro':'🌙 Oscuro';
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-item').forEach(item=>{
+      item.addEventListener('click',()=>{
+        item.classList.toggle('open');
+      });
+    });
+
+    // Simple edit modal (inline prompt) for title/author
+    document.getElementById('editBtn').addEventListener('click',()=>{
+      const newTitle = prompt('Título principal', document.querySelector('header .title h1').textContent);
+      if(newTitle) document.querySelector('header .title h1').textContent = newTitle;
+      const newAuthor = prompt('Autores (separados por coma)', document.querySelector('.summary div strong').nextSibling.textContent.trim());
+      if(newAuthor) document.querySelector('.summary div').innerHTML = `<strong>Autores:</strong> ${newAuthor} — <span class="accent-text">[Nombre del colegio]</span><br><small class="muted">Octubre 2025 · Revista digital</small>`;
+    });
+
+    // Small accessibility: keyboard support for accordion
+    document.addEventListener('keydown', (e)=>{
+      if(e.key==='?' ) alert('Navega con las secciones: Portada, Artículo, Sección Didáctica, Referencias. Usa el botón Imprimir para exportar a PDF.');
+    });
+
+    // Set initial theme based on prefers-color-scheme
+    if(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches){
+      dark = true; root.setAttribute('data-theme','dark'); themeBtn.textContent='☀️ Claro';
+    }
+
+  </script>
+
+
+
+            <script>// Write JavaScript here</script>
+        
+    
+</body>
